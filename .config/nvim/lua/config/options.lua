@@ -19,7 +19,7 @@ vim.opt.background = "dark"
 -- backups and clipboard
 vim.opt.swapfile = false
 vim.opt.backup = false
-vim.api.nvim_set_option("clipboard", "unnamedplus")
+vim.opt.clipboard = "unnamedplus"
 
 -- search
 vim.opt.hlsearch = true
@@ -28,3 +28,4 @@ vim.opt.ignorecase = true
 vim.opt.smartcase = true
 
 vim.hl = vim.highlight
+
