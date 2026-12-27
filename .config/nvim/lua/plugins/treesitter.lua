@@ -2,12 +2,9 @@ return {
   "nvim-treesitter/nvim-treesitter",
   event = { "BufReadPre", "BufNewFile" },
   build = ":TSUpdate",
-  dependencies = {
-    "windwp/nvim-ts-autotag",
-  },
   config = function()
     -- import nvim-treesitter plugin
-    local treesitter = require("nvim-treesitter.configs")
+    local treesitter = require("nvim-treesitter.config")
 
     -- configure treesitter
     treesitter.setup({ -- enable syntax highlighting
@@ -19,19 +16,18 @@ return {
       -- ensure these language parsers are installed
       ensure_installed = {
         "python",
-	      "lua",
-	      "yaml",
-	      "bash",
-	      "terraform",
-	      "html",
-	      "css",
-	      "dockerfile",
-	      "markdown",
+        "go",
         "json",
+        "yaml",
+        "html",
+        "css",
+        "prisma",
         "markdown",
         "markdown_inline",
         "bash",
+        "lua",
         "vim",
+        "dockerfile",
         "gitignore",
         "vimdoc",
       },
@@ -48,5 +44,6 @@ return {
 
     -- use bash parser for zsh files
     vim.treesitter.language.register("bash", "zsh")
-  end
+  end,
 }
+
