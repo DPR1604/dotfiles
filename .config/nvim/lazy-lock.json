@@ -6,6 +6,7 @@
   "harpoon": { "branch": "harpoon2", "commit": "87b1a3506211538f460786c23f98ec63ad9af4e5" },
   "indent-blankline.nvim": { "branch": "master", "commit": "241f445e6b6e71880a5c535d450e36d9e85c9f61" },
   "lazy.nvim": { "branch": "main", "commit": "bd97f99410c0297f142a22fed82620876ac78a49" },
+  "lazygit.nvim": { "branch": "main", "commit": "8557434b285217fd0e284da252638567cebb3240" },
   "lualine.nvim": { "branch": "master", "commit": "221ce6b2d999187044529f49da6554a92f740a96" },
   "mason-lspconfig.nvim": { "branch": "main", "commit": "761d376b5fbe6b21f659432ffadc1205c660176c" },
   "mason-tool-installer.nvim": { "branch": "main", "commit": "443f1ef8b5e6bf47045cb2217b6f748a223cf7dc" },
